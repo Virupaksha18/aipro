@@ -76,8 +76,8 @@ export default function SurpriseFinal() {
           Happy Birthday
         </h1>
 
-        <h2 className="text-3xl text-purple-400 mt-2">
-          {name} 💖
+        <h2 className="text-3xl md:text-4xl font-bold text-blue-400">
+          Paapu 💖
         </h2>
 
         {/* 🎂 Cake + Candle */}
@@ -135,6 +135,15 @@ export default function SurpriseFinal() {
   <div className="text-5xl animate-bounce">🎁</div>
   <span className="mt-2 text-sm text-gray-300">
     Just a Note ✉️
+  </span>
+</div>
+<div
+  onClick={() => navigate("/gift-cake")}
+  className="flex flex-col items-center cursor-pointer hover:scale-110 transition"
+>
+  <div className="text-5xl animate-bounce">🎁</div>
+  <span className="mt-2 text-sm text-gray-300">
+    Cut the Cake 🎂
   </span>
 </div>
 

@@ -10,6 +10,7 @@ import SurpriseLoading from "./pages/SurpriseLoading";
 import GiftDrawing from "./pages/GiftDrawing";
 import GiftVideo from "./pages/GiftVideo";
 import GiftLetter from "./pages/GiftLetter";
+import GiftCake from "./pages/GiftCake";
 function App() {
   return (
     <BrowserRouter>
@@ -25,6 +26,7 @@ function App() {
         <Route path="/gift-drawing" element={<GiftDrawing />} />
         <Route path="/gift-video" element={<GiftVideo />} />
         <Route path="/gift-letter" element={<GiftLetter />} />
+        <Route path="/gift-cake" element={<GiftCake />} />
 
       </Routes>
     </BrowserRouter>
