@@ -13,3 +13,48 @@
   animation: float 8s linear infinite;
   opacity: 0.6;
 }
+/* 🔥 Burnt paper effect */
+.burnt-paper {
+  position: relative;
+  background: #f7efe3;
+  filter: sepia(0.25);
+}
+
+.burnt-paper::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  background: radial-gradient(
+      circle at top left,
+      rgba(90, 58, 36, 0.9),
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at top right,
+      rgba(90, 58, 36, 0.9),
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at bottom left,
+      rgba(90, 58, 36, 0.9),
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(90, 58, 36, 0.9),
+      transparent 60%
+    );
+  z-index: -1;
+  border-radius: 18px;
+}
+
+.burnt-paper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow:
+    inset 0 0 35px rgba(60, 30, 10, 0.45),
+    0 0 40px rgba(40, 20, 5, 0.8);
+  border-radius: 16px;
+  pointer-events: none;
+}

@@ -32,34 +32,39 @@ export default function GiftLetter() {
 
   useEffect(() => {
     let i = 0;
+
     const interval = setInterval(() => {
       setVisibleLines((prev) => [...prev, lines[i]]);
       i++;
 
       if (i === lines.length) {
         clearInterval(interval);
-
-        // after reading, return to final page
         setTimeout(() => {
           navigate("/surprise-final");
-        }, 8000); // 8 seconds pause
+        }, 8000);
       }
-    }, 700); // typing speed
+    }, 700);
 
     return () => clearInterval(interval);
   }, [navigate]);
 
   return (
-    <div className="min-h-screen bg-[#fffafc] flex items-center justify-center px-6">
-      <div className="max-w-xl text-left space-y-3 text-gray-800 text-lg leading-relaxed font-serif">
-        {visibleLines.map((line, index) => (
-          <p
-            key={index}
-            className="animate-fadeUp"
-          >
-            {line || <span>&nbsp;</span>}
-          </p>
-        ))}
+    <div className="min-h-screen flex items-center justify-center px-6
+      bg-gradient-to-b from-[#2b1d14] to-[#1a120c]">
+
+      {/* 📜 Burnt Paper */}
+      <div
+        className="burnt-paper max-w-xl w-full p-8 md:p-12
+        text-gray-800 text-lg leading-relaxed
+        shadow-2xl rounded-2xl animate-fadeUp"
+      >
+        <div className="space-y-3 font-['Dancing_Script'] relative">
+          {visibleLines.map((line, index) => (
+            <p key={index} className="animate-fadeUp">
+              {line || <span>&nbsp;</span>}
+            </p>
+          ))}
+        </div>
       </div>
     </div>
   );
